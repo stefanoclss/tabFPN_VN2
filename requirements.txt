@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+tabpfn-client
+click
+pydantic
+pytest
+black
+ruff
+mypy
+jupyter
